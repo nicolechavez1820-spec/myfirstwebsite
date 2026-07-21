@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="with=device-width, initial-scale=1.0">
+        <title>JessAcctg</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+    </head>
+<body>
+<section class="sub-header">
+    <nav>
+        <a href="index.html"><img src="images/jess.png"></a>
+        <div class="nav-links" id="navlinks">
+            <i class="fa fa-times" onclick="hidemenu()"></i>
+            <ul>
+                <li><a href="index.html"><strong>HOME</strong></a></li>
+                <li><a href="about.html"><strong>ABOUT US</strong></a></li>
+                <li><a href="services.html"><strong>SERVICES</strong></a></li>
+                <li><a href="contact.html"><strong>CONTACT US</strong></a></li>
+                <li><a href="fqs.html"><strong>FAQs</strong></a></li>
+            </ul>
+        </div>  
+        <i class="fa fa-bars" onclick="showmenu()"></i>
+    </nav>
+    <h1>ABOUT US - JESS ACCOUNTING SERVICES</h1>
+</section>
+
+<!------About us content------->
+<section class="about-us">
+    <div>
+        <p>
+            <p class="large-text"> At <span class="bold">Jess Accounting Services</span>, we do more than just manage numbers—ours is a mission of true financial stewardship. <span class="bold">Based in the Philippines</span>, we are a premier accounting, bookkeeping, and tax services provider dedicated to protecting and scaling your financial health.</p>
+        </p>
+    </div>
+    <div>
+        <p>
+            <p class="large-text">We act as the <span class="bold">reliable back-office</span> anchor for local Philippine businesses navigating complex regulatory environments and offshore accounting firms looking to expand their operational capacity.</p>
+        </p>
+    </div>
+
+    <div>
+        <h3>What We Do:</h3>
+    </div>
+
+    <div>
+        <h4>We handle your entire financial ecosystem with absolute precision, focusing on:</h4>
+        <p>
+            <li><strong>End-to-End Accounting:</strong> Document organization, ledger maintenance, and day-to-day bookkeeping.</li>
+            <li><strong>Compliance & Growth:</strong> Stress-free BIR compliance, accurate payroll processing, and smooth business registration.</li>
+            <li><strong>Management Accounting:</strong> Crafting clear, actionable financial reports that explain your true business performance.</li>
+        </p>
+    </div>
+
+        <h4>Beyond the Ledgers</h4>
+        <p>
+            We do not just look backward at what you spent. We analyze your financial data to deliver tactical tax and financial advice. By turning complex data into clear strategic insights, we help you fix cash flow leaks, address financial bottlenecks, and build a lasting business legacy.
+        </p>
+    </div>
+</section>
+
+
+
+<!----Footer------>
+<footer class="footer">
+    <div class="footer-container">
+
+        <p class="copyright">
+            Copyright &copy; 2026 <strong>Jess Accouting</strong>
+            All rights reserved
+        </p>
+
+        <div class="footer-links">
+            <a href="about.html">About Us</a> |
+            <a href="#">Privacy Policy</a> |
+            <a href="#">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<!--------JavaScript for Toggle Menu------->  
+<script>
+
+    var navlinks = document.getElementById("navlinks");
+
+    function showmenu(){
+        navlinks.style.right = "0";
+    }
+    function hidemenu(){
+        navlinks.style.right = "-200px";
+    }
+</script>
+
+</body>
+</html>

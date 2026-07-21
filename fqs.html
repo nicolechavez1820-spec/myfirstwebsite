@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="with=device-width, initial-scale=1.0">
+        <title>JessAcctg</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+    </head>
+<body>
+<section class="sub-header">
+    <nav>
+        <a href="index.html"><img src="images/jess.png"></a>
+        <div class="nav-links" id="navlinks">
+            <i class="fa fa-times" onclick="hidemenu()"></i>
+            <ul>
+               <li><a href="index.html"><strong>HOME</strong></a></li>
+                <li><a href="about.html"><strong>ABOUT US</strong></a></li>
+                <li><a href="services.html"><strong>SERVICES</strong></a></li>
+                <li><a href="contact.html"><strong>CONTACT US</strong></a></li>
+                <li><a href="fqs.html"><strong>FAQs</strong></a></li>
+            </ul>
+        </div>  
+        <i class="fa fa-bars" onclick="showmenu()"></i>
+    </nav>
+    <h1>Frequently Asked Questions<strong> (FAQs)</strong></h1>
+</section>
+
+<!----------FAQS----------->
+<section class="question">
+
+    <d>
+            <h2>Q. What services do you offer?</h2>
+            <p>
+                <li>We provide monthly <strong>bookkeeping, BIR tax compliance, management accounting, </strong> and <strong>scalable back-office support </strong>for offshore firms.</li>
+            </p>
+        </div>
+
+            <h2>Q. For Philippine Clients, Can you help with BIR tax compliance and filing?</h2>
+            <p>
+                <li>Yes. We handle your <strong>tax preparation, filings,</strong> and <strong>financial reporting</strong> to ensure you stay fully compliant and avoid heavy BIR penalties.</li>
+            </p>
+
+        </div>
+
+
+            <h2>Q. What accounting software do you use?</h2>
+            <p>
+                <li>We primarily work with cloud-based platforms like <strong>Online</strong> and <strong>Xero</strong> to keep your financial records secure and accessible in real-time.</li>
+            </p>
+        </div>
+    </div>
+    <div>
+            <h2>Q. For Offshore Partners, How do you handle white-label bookkeeping for offshore firms?</h2>
+            <p>
+                <li>We act as your <strong>reliable back-office</strong> team. We manage your diverse client workloads seamlessly under your brand guidelines and quality standards.</li>
+            </p>
+        </div>
+
+            <h2>Q. How do we get started?</h2>
+            <p>
+                <li>Click <strong><a href="contact.html">"Book a Financial Review"</a></strong> to schedule a brief discovery call.<br>We will discuss your current financial bottlenecks and create a customized service plan.</li>
+            </p>
+        </div>
+    </div>
+    <div>
+       
+    </div>
+
+</section>
+
+<!----Footer------>
+<footer class="footer">
+    <div class="footer-container">
+
+        <p class="copyright">
+            Copyright &copy; 2026 <strong>Jess Accouting</strong>
+            All rights reserved
+        </p>
+
+        <div class="footer-links">
+            <a href="about.html">About Us</a> |
+            <a href="#">Privacy Policy</a> |
+            <a href="#">Contact</a>
+        </div>
+    </div>
+</footer>
+
+<!--------JavaScript for Toggle Menu------->  
+<script>
+
+    var navlinks = document.getElementById("navlinks");
+
+    function showmenu(){
+        navlinks.style.right = "0";
+    }
+    function hidemenu(){
+        navlinks.style.right = "-200px";
+    }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="with=device-width, initial-scale=1.0">
+        <title>JessAcctg</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+    </head>
+<body>
+<section class="sub-header">
+    <nav>
+        <a href="index.html"><img src="images/jess.png"></a>
+        <div class="nav-links" id="navlinks">
+            <i class="fa fa-times" onclick="hidemenu()"></i>
+            <ul>
+               <li><a href="index.html"><strong>HOME</strong></a></li>
+                <li><a href="about.html"><strong>ABOUT US</strong></a></li>
+                <li><a href="services.html"><strong>SERVICES</strong></a></li>
+                <li><a href="contact.html"><strong>CONTACT US</strong></a></li>
+                <li><a href="fqs.html"><strong>FAQs</strong></a></li>
+            </ul>
+        </div>  
+        <i class="fa fa-bars" onclick="showmenu()"></i>
+    </nav>
+    <h1>CONTACT US</h1>
+</section>
+
+<!------Contact Us------->
+
+<section class="Contact-us">
+    <div class="row">
+        <div class="contact-col">
+            <div>
+                <span>
+                    <h5>Jess Accounting Services, 2F Unit H, South City Homes, MJM Bldg, B19 L21 & 22 South City Drive, Santo Tomas, Biñan, 4024 Laguna</h5>
+                    <p>Monday - Friday, 9:00 am - 6:00 pm</p>
+                </span>
+            </div>
+        </div>
+<div class="contact-col">
+    <form action="form-handler.php" method="post">
+        <input type="text" name="name" placeholder="Enter Your Name" required>
+        <input type="email" name="email" placeholder="Enter Email Address" required>
+        <input type="text" name="business name" placeholder="Business Name" required>
+        <input type="text" name="business address" placeholder="Business Address" required>
+        <select id="business-structure" name="business_structure" required>
+            <option value="" disabled selected>Select Business Structure</option>
+            <option value="sole_proprietorship">Sole Proprietorship</option>
+            <option value="partnership">Partnership</option>
+            <option value="corporation">Corporation</option>
+        </select>
+        
+        <p>Select the Services you need:</p>
+        <div class="row">
+        <div class="service-option">
+            <input type="checkbox" id="Bookkeeping" name="service" value="Bookkeeping" required>
+            <label for="Bookkeeping">Bookkeeping</label>
+
+            <input type="checkbox" id="BIR Compliance" name="service" value="BIR Compliance" required>
+            <label for="BIR Compliance">BIR Compliance</label>
+      
+            <input type="checkbox" id="Payroll" name="service" value="Payroll" required>
+            <label for="Payroll">Payroll</label>
+            
+            <input type="checkbox" id="Management Accounting" name="service" value="Management Accounting" required>
+            <label for="Management Accounting">Management Accounting</label>
+        </div>
+        </div>
+
+    <p>What accounting software do you currently use?</p>
+        <div class="row">
+        <div class="service-option">
+            <input type="checkbox" id="QBO" name="software" value="QBO" required>
+            <label for="QBO">QBO</label>
+
+            <input type="checkbox" id="Xero" name="software value="Xero" required>
+            <label for="Xero">Xero</label>
+      
+            <input type="checkbox" id=" FreshBooks" name="software" value=" FreshBooks" required>
+            <label for=" FreshBooks"> FreshBooks</label>
+            
+            <input type="checkbox" id="Excel/Spreadsheets" name="software" value="Excel/Spreadsheets" required>
+            <label for="Excel/Spreadsheets">Excel/Spreadsheets</label>
+
+            <input type="checkbox" id="None" name="software" value="None" required>
+            <label for="None">None</label>
+        </div>
+        </div>
+
+
+
+
+
+        <p>Are your financial book currently up to date?</p>
+        <div class="book-col">
+            <input type="radio" id="yes" name="choice" value="yes" required>
+            <label for="yes">Yes</label>
+
+            <input type="radio" id="No, I need clean up" name="choice" value="No, I need clean up">
+            <label for="No, I need clean up">No, I need clean up</label>
+
+            <input type="radio" id="I'm not sure" name="choice" value="I'm not sure">
+            <label for="I'm not sure">I'm not sure</label>
+        </div>
+    </form>    
+    <div>
+        <button type="submit" class="hero-btn red-btn">Book Now</button>
+
+    </div>
+    </div>
+
+        
+</div>
+    </div>
+</section>
+
+
+
+<!----Footer------>
+<footer class="footer">
+    <div class="footer-container">
+
+        <p class="copyright">
+            Copyright &copy; 2026 <strong>Jess Accouting</strong>
+            All rights reserved
+        </p>
+
+        <div class="footer-links">
+            <a href="about.html">About Us</a> |
+            <a href="#">Privacy Policy</a> |
+            <a href="#">Contact</a>
+        </div>
+    </div>
+</footer>
+<!--------JavaScript for Toggle Menu------->  
+<script>
+
+    var navlinks = document.getElementById("navlinks");
+
+    function showmenu(){
+        navlinks.style.right = "0";
+    }
+    function hidemenu(){
+        navlinks.style.right = "-200px";
+    }
+</script>
+
+</body>
+</html>
